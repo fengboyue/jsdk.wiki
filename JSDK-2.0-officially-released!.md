@@ -4,9 +4,9 @@ Looking back on my wish 13 years ago (To make JS development as powerful as Java
 
 **[Milestone Version]**
 
-After more than two years of hard coding, the new version of JSDK (v2.0) was officially released on GitHub last night!
+After more than two years of hard coding, the new JSDK (v2.0) was officially released on GitHub last night!
 
-The new version is completely developed based on ES6 + TypeScript syntax. And defines its own library loading mechanism, which is consistent with the future ES specification. ——Those old and ugly library loading modes is no longer needed.
+The new version is developed based on ES6 + TypeScript syntax. And defines its own library loading mechanism, which is consistent with the future ES specification. ——Those old and ugly library loading modes is no longer needed.
 
 Without their works, JSDK could not reach the new level. Otherwise It can only be an enhanced version after 1.0, which be on the same level with YUI/Sencha or react/vue/Angular etc.
 
