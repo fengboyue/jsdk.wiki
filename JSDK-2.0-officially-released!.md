@@ -17,7 +17,7 @@ Now, more and more JS developers have realized the benefits of TypeScript syntax
 
 Let's make a illusion example with java. Java developers generally use the latest Java language specification and write java code on IDE such as eclipse (no one just only uses the outdated Java language specification or write Java code on notepad). However, if there is no JDK, then all Java language specifications are papers, so Java engineers would be busy on writing or integrating "their own JDK". Such Java world must be very chaotic, inefficient and terrible.
 
-If I am a member of "such Java World", I have to learn "their own JDK" used by various of companies from beginning for finding a java job. Sad and helpless!
+If I am a member of "Such Java World", I have to learn "their own JDK" used by various of companies from beginning for finding a java job. Sad and helpless!
 
 But today, the chaotic JS world can sees two very good things:
 One is ES6 and TS syntax enable JS syntax supports to the level of compile language.
