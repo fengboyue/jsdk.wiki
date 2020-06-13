@@ -3,6 +3,7 @@ Using JS for more than 20 years, I really love and hate this language.
 Looking back on my wish 13 years ago (To make JS development as powerful as Java), after many years, many twists and turns, today I can say loudly: I finally made it!
 
 **[Milestone Version]**
+
 After more than two years of hard coding, the new version of JSDK (v2.0) was officially released on GitHub last night!
 
 The new version is completely developed based on ES6 + TypeScript syntax. And defines its own library loading mechanism, which is consistent with the future ES specification. ——Those old and ugly library loading modes is no longer needed.
@@ -13,7 +14,7 @@ Without their works, JSDK could not reach the new level. Otherwise It can only b
 
 Now, more and more JS developers have realized the benefits of TypeScript syntax, and begin to use TS + VSCode to develop JS libraries or applications. However, the various of basic JS frameworks they chose brought many hidden problems. For example: may not compatible with ES6 syntax; may not use TS syntax; basic features is too weak; not portable; library loading and component definition are really strange.
 
-Let's make a  with java development. Java developers generally use the latest Java language specification and write java code on IDE such as eclipse (no one just only uses the outdated Java language specification or write Java code on notepad). However, if there is no JDK, then all Java language specifications is a paper, so Java engineers would be busy on writing or integrating "their own JDK". Then such Java world must be very chaotic, inefficient and terrible.
+Let's make a illusion with java development. Java developers generally use the latest Java language specification and write java code on IDE such as eclipse (no one just only uses the outdated Java language specification or write Java code on notepad). However, if there is no JDK, then all Java language specifications is a paper, so Java engineers would be busy on writing or integrating "their own JDK". Then such Java world must be very chaotic, inefficient and terrible.
 
 If I am a member of "such Java World", I have to learn "their own JDK" used by various of companies from beginning for finding a job. Sad and helpless!
 
