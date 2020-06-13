@@ -32,4 +32,4 @@ https://fengboyue.github.io/jsdk/docs/#/en/quick
 
 In version 2.x, only bugs fixes and little functions, no major features will be released.
 
-In version 3.0, i plan to provide animation library and game library, which will bring direct help to animation and game development. (The JSGF game framework in version 0.6.x will be rewritten by TS language and ported to 3.0)
+In version 3.0, I plan to provide animation library and game library, which will bring direct help to animation and game development. (The JSGF game framework in version 0.6.x will be rewritten by TS language and ported to 3.0)
