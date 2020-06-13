@@ -9,7 +9,7 @@ After more than two years of hard coding, the new JSDK (v2.0) was officially rel
 The new version is developed based on ES6 + TypeScript syntax. And defines its own library loading mechanism, which is consistent with the future ES specification. ——Those old and ugly library loading modes is no longer needed.
 
 Here, thank ES6, TypeScript teams first! Vscode also greatly help my develop works. It's really great!
-Without their works, JSDK could not reach the new level. Otherwise It can only be an enhanced version after 1.0, which be on the same level with YUI/Sencha or react/vue/Angular etc.
+Without their works, JSDK could not reach the new level. Otherwise It only be an enhanced version after 1.0, which be on the same level with YUI/Sencha or react/vue/Angular etc.
 
 **[Significance of JSDK]**
 
