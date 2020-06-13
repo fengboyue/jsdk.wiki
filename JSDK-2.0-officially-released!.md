@@ -20,8 +20,8 @@ Let's make a illusion example with java. Java developers generally use the lates
 If I am a member of "Such Java World", I have to learn "their own JDK" used by various of companies from beginning for finding a java job. Sad and helpless!
 
 But today, the chaotic JS world can sees two very good things:
-One is ES6 and TS syntax enable JS syntax supports to the level of compile language.
-Second is JSDK 2.0 full plays all the advantages of ES6 and TS syntax, and can completely solve the long-term confusion of JS general base library.
+* One is ES6 and TS syntax enable JS syntax supports to the level of compile language.
+* Second is JSDK 2.0 full plays all the advantages of ES6 and TS syntax, and can completely solve the long-term confusion of JS general base library.
 
 **[New Features]**
 
