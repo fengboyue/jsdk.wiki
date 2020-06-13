@@ -4,7 +4,7 @@ Looking back on my wish 13 years ago (To make JS development as powerful as Java
 
 **[Milestone Version]**
 
-After more than two years of hard coding, the new JSDK (v2.0) was officially released on GitHub last night!
+After more than two years of hard work, the new JSDK was officially released on GitHub last night!
 
 The new version is developed based on ES6 + TypeScript syntax. And defines its own library loading mechanism, which is consistent with the future ES specification. ——Those old libraries loading modes is no longer needed.
 
@@ -31,5 +31,5 @@ https://fengboyue.github.io/jsdk/docs/#/en/quick
 **[Future Road Map]**
 
 In version 2.x, only bugs fixes and little functions, no major features will be released.
-In version 3.0, i plan to provide animation library and game library, which will bring direct help to animation and game development.
-(The JSGF game framework in version 0.6.x will be rewritten by TS language and ported to 3.0)
+
+In version 3.0, i plan to provide animation library and game library, which will bring direct help to animation and game development. (The JSGF game framework in version 0.6.x will be rewritten by TS language and ported to 3.0)
