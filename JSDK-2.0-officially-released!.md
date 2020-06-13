@@ -15,7 +15,7 @@ Without their basic works, JSDK could not reach new level. Otherwise It only is 
 
 Now, more and more JS developers have realized the benefits of TypeScript syntax, and begin to use TS + VSCode to develop JS libraries or applications. However, the various of basic JS frameworks they chose brought many hidden problems. For example: may not compatible with ES6 syntax; may not use TS syntax; basic features is too weak; not portable; library loading and component definition are really strange.
 
-There is a comparison to understand the above i talk. Java developers generally use latest Java language specifications and write java code on IDE such as eclipse (no one just only uses the outdated Java language specifications or write Java code on notepad). However, **if there is no JDK**, then all Java language specifications are papers, so Java developers would be busy on writing or integrating "their own JDK". Such Java world must be very chaotic, inefficient and terrible.
+There is a comparison to understand the above I talk. Java developers generally use latest Java language specifications and write java code on IDE such as eclipse (no one just only uses the outdated Java language specifications or write Java code on notepad). However, **if there is no JDK**, then all Java language specifications are papers, so Java developers would be busy on writing or integrating "their own JDK". Such Java world must be very chaotic, inefficient and terrible.
 
 If I am a member of "Such Java World", I have to learn "their own JDK" used by lots of companies from beginning for finding a java job. Sad and helpless!
 
@@ -32,4 +32,4 @@ https://fengboyue.github.io/jsdk/docs/#/en/quick
 
 In version 2.x, only bugs fixes and little functions, no major features will be released.
 
-In version 3.0, I plan to provide animation library and game library, which will bring direct help to animation and game development. (The JSGF game framework in version 0.6.x will be rewritten by TS language and ported to 3.0)
+In version 3.0, I plan to provide animation library and game library, which will bring direct help to animation and game development. (The JSGF game framework in version 0.6.x will be rewritten by TS and ported to 3.0)
